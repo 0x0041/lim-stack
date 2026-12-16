@@ -15,6 +15,7 @@ A personal-assistant stack for [Hermes Agent](https://github.com/NousResearch/he
 | [`lim-journal`](https://github.com/0x0041/lim-journal) | Session journal: records every turn mechanically into a human-readable daily journal with secret masking; general session handoff rules | plugin + skill |
 | [`lim-backup`](https://github.com/0x0041/lim-backup) | Multi-stage backup: integrity check, local snapshot, mirror to an external disk, git mirrors of notes and code with secret screening, graph copy, monthly archive | script + launchd template |
 | [`lim-skills`](https://github.com/0x0041/lim-skills) | General skills: decision checklist, first-principles analysis, night mode, risk reporting protocol, research report, open-source release prep | skills |
+| [`lim-vault`](https://github.com/0x0041/lim-vault) | Note-vault skeleton: folder layout, entry READMEs and note templates (day file, task file, research set), the keeping skills, board and memory helper scripts — shipped without a single note | vault skeleton + skills + scripts |
 
 The repositories are public under the MIT license.
 
@@ -38,7 +39,7 @@ hermes plugins enable lim-guard
 hermes plugins install 0x0041/lim-guard
 ```
 
-Then read that module's README for its parameters. Skills without a plugin are copied or linked from `lim-skills/skills/<name>` into `$HERMES_HOME/skills/`. The backup module is a script, not a plugin: see its README for the configuration file and the scheduler template.
+Then read that module's README for its parameters. Skills without a plugin are copied or linked from `lim-skills/skills/<name>` into `$HERMES_HOME/skills/`. `lim-vault` is not a plugin: copy its `vault/` into the folder the assistant uses as its working directory and its `skills/` next to the others (see its README). The backup module is a script, not a plugin: see its README for the configuration file and the scheduler template.
 
 ## Principles
 
