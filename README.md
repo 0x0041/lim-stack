@@ -19,7 +19,7 @@ A personal-assistant stack for [Hermes Agent](https://github.com/NousResearch/he
 
 The repositories are public under the MIT license.
 
-**Before you enable `lim-graph`:** when the environment or the environment file of Hermes holds `OPENROUTER_API_KEY`, the plugin uses the cloud services by itself, and your questions and pieces of your memory go to a third party. Its README says what is sent and how to turn it off.
+**The cloud in `lim-graph` is off by default.** The plugin reads no key and calls no cloud service until you set `cloud: true` in its settings, even when Hermes already holds `OPENROUTER_API_KEY`. After that your questions and pieces of your memory go to a third party; its README says what is sent.
 
 ## Install everything
 
